@@ -1,0 +1,65 @@
+export { NodegresClient } from './client';
+export { NodegresHttpError } from './http';
+
+export type {
+  // Client config
+  NodegresClientOptions,
+
+  // Query types
+  AggregateParams,
+  ColumnFilter,
+  DeleteParams,
+  FindManyParams,
+  FindOneParams,
+  IncludeClause,
+  OrderByClause,
+  PaginatedResponse,
+  SelectClause,
+  SortDirection,
+  UpdateParams,
+  WhereFilter,
+
+  // Transaction types
+  TransactionAggregate,
+  TransactionCreateMany,
+  TransactionCreateOne,
+  TransactionDeleteMany,
+  TransactionDeleteOne,
+  TransactionFindMany,
+  TransactionFindOne,
+  TransactionOperation,
+  TransactionResult,
+  TransactionUpdateMany,
+  TransactionUpdateOne,
+
+  // Domain types
+  AccessControlEntity,
+  ApiAction,
+  ApiKey,
+  AuthProvider,
+  AuthResponse,
+  AuthTokens,
+  CreateColumnOptions,
+  DatabaseColumn,
+  DatabaseForeignKey,
+  DatabaseIndex,
+  DatabaseSchema,
+  DatabaseTable,
+  DataTrigger,
+  Datasource,
+  DatasourceType,
+  EngineSetting,
+  EntityPermissions,
+  FileLibrary,
+  FileLibraryFile,
+  LoginRequest,
+  RegisterRequest,
+  Relation,
+  Role,
+  RolePermissions,
+  SettingValueType,
+  TableSetting,
+  User,
+  WebhookEvent,
+  Webhook,
+} from './types';

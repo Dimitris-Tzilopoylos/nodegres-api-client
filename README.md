@@ -280,7 +280,7 @@ where: {
 ## Error Handling
 
 ```ts
-import { NodegresClient, NodegresHttpError } from 'nodegres-client';
+import { NodegresClient, NodegresHttpError } from 'nodegres-api-client';
 
 try {
   await client.entities.findOne('public', 'users', { where: { id: { _eq: 'bad' } } });

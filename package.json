@@ -40,6 +40,15 @@
     "postgresql",
     "rest"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dimitris-Tzilopoylos/nodegres-api-client.git"
+  },
+  "homepage": "https://github.com/Dimitris-Tzilopoylos/nodegres-api-client#readme",
+  "bugs": {
+    "url": "https://github.com/Dimitris-Tzilopoylos/nodegres-api-client/issues"
+  },
+  "author": "Dimitris Tzilopoylos",
   "license": "ISC",
   "dependencies": {
     "qs": "^6.13.0"

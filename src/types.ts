@@ -301,7 +301,7 @@ export interface AuthResponse extends AuthTokens {
 }
 
 export interface LoginRequest {
-  email: string;
+  identity: string;
   password: string;
 }
 
